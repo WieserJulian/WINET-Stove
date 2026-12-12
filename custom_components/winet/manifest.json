@@ -1,6 +1,9 @@
 {
   "domain": "winet",
   "name": "WiNET Pellet Stove",
+  "categories": [
+    "climate.thermostats_heating"
+  ],
   "codeowners": [
     "@WieserJulian"
   ],
